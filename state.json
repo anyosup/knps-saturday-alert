@@ -1,9 +1,6 @@
 {
-  "available": {
-    "소백산|2026-12-12": 1,
-    "지리산|2026-12-12": 5
-  },
+  "available": {},
   "error_notified": false,
   "initialized": true,
-  "last_checked": "2026-12-10"
+  "last_checked": "2026-12-11"
 }
